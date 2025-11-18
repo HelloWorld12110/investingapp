@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "typeRoots": ["./src/types", "./node_modules/@types"],
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "jsx": "react-native",
+    "types": ["expo", "react", "react-native"],
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "customConditions": ["react-native"]
+  },
+  "extends": "expo/tsconfig.base",
+  "include": ["src/**/*"]
+}

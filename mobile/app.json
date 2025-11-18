@@ -1,0 +1,105 @@
+{
+  "expo": {
+    "name": "mobile",
+    "slug": "mobile",
+    "version": "1.0.0",
+    "scheme": "investingapp",
+    "orientation": "portrait",
+    
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.investingapp.mobile",
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {},
+    "extra": {
+      "eas": {
+        "projectId": "local-dev"
+      },
+      "EXPO_PUBLIC_GOOGLE_CLIENT_ID": "458574701795-a43361pcm05t2j90b00h1i2lm5uo8pfj.apps.googleusercontent.com",
+      "API_BASE": "http://10.0.2.2:4000",
+      "RPC_URL": "https://sepolia.infura.io/v3/e6fad1227325440fb9a234dedab899e5",
+      "ENTRY_POINT": "0x5FF137D4b0FDCD49DcA30c7CF57E578a026d2789",
+      "BACKUP_URL": "http://10.0.2.2:4000",
+      "BACKUP_TOKEN": "",
+      "EVM_RPC_TESTNET": {
+        "ethereum-sepolia": "https://sepolia.infura.io/v3/e6fad1227325440fb9a234dedab899e5",
+        "polygon-amoy": "https://polygon-amoy.infura.io/v3/e6fad1227325440fb9a234dedab899e5",
+        "base-sepolia": "https://base-sepolia.infura.io/v3/e6fad1227325440fb9a234dedab899e5",
+        "optimism-sepolia": "https://optimism-sepolia.infura.io/v3/e6fad1227325440fb9a234dedab899e5",
+        "arbitrum-sepolia": "https://arbitrum-sepolia.infura.io/v3/e6fad1227325440fb9a234dedab899e5"
+      },
+      "APTOS_NETWORK": "testnet",
+      "EVM_CHAINSET": "testnet",
+      "SOLANA_PROGRAM_ID": "11111111111111111111111111111111",
+      "EVM_CHAINS_TESTNET": [
+        {
+          "name": "base-sepolia",
+          "factoryAddress": "0x09A2F2D9F414Cf3505873951B995b6da62a8d711",
+          "initCodeHash": "0x7ab023073d3e649bc942bbad24d2f80bde8e58ca5872d1893c09e63cb75368c8",
+          "derivation": "smart"
+        },
+        {
+          "name": "ethereum-sepolia",
+          "factoryAddress": "0x09A2F2D9F414Cf3505873951B995b6da62a8d711",
+          "initCodeHash": "0x7ab023073d3e649bc942bbad24d2f80bde8e58ca5872d1893c09e63cb75368c8",
+          "derivation": "smart"
+        },
+        {
+          "name": "polygon-amoy",
+          "factoryAddress": "0x6eF31849c9B919bd8B93F4B6f91D9CC67B881719",
+          "initCodeHash": "0x7ab023073d3e649bc942bbad24d2f80bde8e58ca5872d1893c09e63cb75368c8",
+          "derivation": "smart"
+        },
+        {
+          "name": "arbitrum-sepolia",
+          "factoryAddress": "0x9F5f4aCFC78EFf0d2D432eEbf3963b31B8BbEf16",
+          "initCodeHash": "0x7ab023073d3e649bc942bbad24d2f80bde8e58ca5872d1893c09e63cb75368c8",
+          "derivation": "smart"
+        }
+      ],
+      "EVM_CHAINS_MAINNET": [
+        {
+          "name": "base",
+          "factoryAddress": "0x0000000000000000000000000000000000000000",
+          "initCodeHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "derivation": "smart"
+        },
+        {
+          "name": "ethereum",
+          "factoryAddress": "0x0000000000000000000000000000000000000000",
+          "initCodeHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "derivation": "smart"
+        },
+        {
+          "name": "polygon",
+          "factoryAddress": "0x0000000000000000000000000000000000000000",
+          "initCodeHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "derivation": "smart"
+        },
+        {
+          "name": "arbitrum",
+          "factoryAddress": "0x0000000000000000000000000000000000000000",
+          "initCodeHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "derivation": "smart"
+        }
+      ]
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-web-browser"
+    ]
+  }
+}

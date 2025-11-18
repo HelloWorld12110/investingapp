@@ -1,0 +1,25 @@
+{
+  "name": "contracts",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "hardhat compile",
+    "deploy:factory": "hardhat run scripts/deployFactory.ts --network sepolia",
+    "deploy:sa-factory:sepolia": "hardhat run scripts/deploySimpleAccountFactory.ts --network sepolia",
+    "deploy:sa-factory:base-sepolia": "hardhat run scripts/deploySimpleAccountFactory.ts --network base-sepolia",
+    "deploy:sa-factory:polygon-amoy": "hardhat run scripts/deploySimpleAccountFactory.ts --network polygon-amoy",
+    "deploy:sa-factory:arbitrum-sepolia": "hardhat run scripts/deploySimpleAccountFactory.ts --network arbitrum-sepolia",
+    "compute:initcodehash": "hardhat run scripts/computeInitCodeHash.ts"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "dotenv": "^16.3.1",
+    "hardhat": "^2.21.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "@account-abstraction/contracts": "^0.6.0",
+    "@openzeppelin/contracts": "^4.9.5"
+  }
+}
